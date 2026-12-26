@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The GDP Breakdown: Q3 2026</title>
+<meta name="claude:search" content="A quarterly explainer of the U.S. GDP report built on Bureau of Economic Analysis data. It shows the quarter's growth rate, how consumer spending, business investment, inventories, government and trade added to or subtracted from growth, and how each quarter's first, second and third estimates were revised. Dark federal-statistics look in a single reading column, like a plain-language economic release or GDP report explainer.">
+<!-- share:start -->
+<link rel="canonical" href="https://dmgerbino.github.io/us-gdp-reports/">
+<meta name="description" content="The economy grew at a 4.3% annual rate in the third quarter, led by business spending on computers and software. A plain-language guide to the U.S. GDP report and how its estimates get revised.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The GDP Breakdown">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://dmgerbino.github.io/us-gdp-reports/">
+<meta property="og:title" content="The GDP Breakdown: Q3 2026">
+<meta property="og:description" content="The economy grew at a 4.3% annual rate in the third quarter, led by business spending on computers and software. A plain-language guide to the U.S. GDP report and how its estimates get revised.">
+<meta property="og:image" content="https://dmgerbino.github.io/us-gdp-reports/og/2026-q3.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The GDP Breakdown, Q3 2026: real GDP grew at a 4.3% annual rate, up from a 3.4% first estimate; 2.3% over the past year; a $33.07 trillion economy; and a bar chart of what added to and subtracted from growth.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@dmgerbino">
+<meta name="twitter:title" content="The GDP Breakdown: Q3 2026">
+<meta name="twitter:description" content="The economy grew at a 4.3% annual rate in the third quarter, led by business spending on computers and software. A plain-language guide to the U.S. GDP report and how its estimates get revised.">
+<meta name="twitter:image" content="https://dmgerbino.github.io/us-gdp-reports/og/2026-q3.png">
+<meta name="twitter:image:alt" content="The GDP Breakdown, Q3 2026: real GDP grew at a 4.3% annual rate, up from a 3.4% first estimate; 2.3% over the past year; a $33.07 trillion economy; and a bar chart of what added to and subtracted from growth.">
+<!-- share:end -->
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Serif:wght@500;600&display=swap">
+<script>(function(){var t=null;try{t=localStorage.getItem("gdp-theme")}catch(e){}document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark")})()</script>
+<style>
+
+/* @dmgerbino design system: IBM Plex Sans + Serif, 8pt grid, Major Third scale.
+   Dark is the default (pure black); light applies only when the reader picks it. */
+:root{
+  font-size:16px; color-scheme:dark;
+  --bg:#000000; --surface:#0D0D0D; --ink:#F0EDEA; --muted:#888580; --rule:#1F1F1F;
+  --accent:#5B9BD5; --accent-soft:#0A1520; --ghost:#1F1F1F;
+  --up:#FF6B52; --down:#3DD68C; --flat:#888580;
+  --toggle-track:#1F1F1F; --toggle-knob:#F0EDEA;
+  --font-body:"IBM Plex Sans",-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --font-data:var(--font-body);
+  --font-serif:"IBM Plex Serif",Georgia,"Times New Roman",serif;
+}
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg:#F7F6F3; --surface:#FFFFFF; --ink:#1A1918; --muted:#5C5750; --rule:#E2DFD8;
+  --accent:#2C4A6E; --accent-soft:#EDF2F9; --ghost:#E2DFD8;
+  --up:#C8412D; --down:#1E6B45; --flat:#5C5750;
+  --toggle-track:#E2DFD8; --toggle-knob:#FFFFFF;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:1rem;line-height:1.6;overflow-x:clip;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-top:calc(24px + env(safe-area-inset-top,0px));padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+.wrap{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:48px}
+:focus-visible{outline:3px solid var(--up);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;line-height:1.2;margin:0}
+h1,h2{font-family:var(--font-serif);font-weight:600}
+h1{font-size:clamp(1.953rem,6vw,3.052rem)}
+h2{font-size:1.563rem}
+h3{font-size:1.25rem;font-weight:600}
+p{margin:0;max-width:68ch}
+.eyebrow{font-family:var(--font-data);font-size:.875rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.muted{color:var(--muted)}
+.small{font-size:.875rem}
+section{display:flex;flex-direction:column;gap:16px}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.chg{font-family:var(--font-data);font-variant-numeric:tabular-nums;font-size:.875rem;white-space:nowrap}
+.chg.up{color:var(--up)} .chg.down{color:var(--down)} .chg.flat{color:var(--flat)}
+.draft{font-family:var(--font-data);font-size:.875rem;color:var(--muted);border:1px solid var(--rule);border-radius:4px;padding:4px 8px;align-self:flex-start}
+
+header{display:flex;flex-direction:column;gap:16px;border-bottom:1px solid var(--rule);padding-bottom:24px}
+.topbar{display:flex;justify-content:flex-end;align-items:center;gap:8px;font-size:.875rem;color:var(--muted)}
+.topbar .home{margin-right:auto;color:var(--muted)}
+.toggle{position:relative;display:inline-block;width:52px;height:28px;cursor:pointer;flex:none}
+.toggle input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.toggle-track{position:absolute;inset:0;border-radius:14px;background:var(--toggle-track);border:1px solid var(--rule)}
+.toggle-track::after{content:'';position:absolute;top:2px;left:2px;width:22px;height:22px;border-radius:50%;background:var(--toggle-knob);border:1px solid var(--rule);transition:transform .28s cubic-bezier(.34,1.56,.64,1)}
+.toggle input:checked+.toggle-track::after{transform:translateX(24px)}
+.toggle input:focus-visible+.toggle-track{outline:3px solid var(--up);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.toggle-track::after{transition:none}}
+.source-line{font-size:.875rem;color:var(--muted)}
+.toc{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:.875rem}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:8px;overflow:hidden}
+.stat{background:var(--surface);padding:16px 24px;display:flex;flex-direction:column;gap:4px}
+.stat .label{font-size:.875rem;color:var(--muted);font-weight:600}
+.stat .value{font-family:var(--font-data);font-size:1.953rem;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.1}
+.stat .sub{font-size:.875rem;color:var(--muted);display:flex;flex-direction:column;gap:2px}
+.takeaways{display:flex;flex-direction:column;gap:8px;margin:0;padding-left:1.2em;max-width:68ch}
+
+.chart{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:24px 16px 16px;display:flex;flex-direction:column;gap:16px}
+.rung{display:grid;grid-template-columns:52px minmax(0,1fr) 64px;align-items:end;gap:12px}
+.mid{display:flex;flex-direction:column;gap:2px}
+.mid .name{font-size:.875rem;color:var(--muted);line-height:1.3}
+.mid .name b{color:var(--ink);font-weight:600}
+.rung .tag{font-family:var(--font-data);font-weight:600;font-size:.875rem}
+.track{position:relative;height:30px}
+.bar{position:absolute;left:0;top:5px;height:20px;background:var(--accent);border-radius:0 2px 2px 0}
+.bar.subset{background:transparent;border:2px solid var(--accent)}
+.ghost{position:absolute;left:0;top:0;height:30px;border-right:2px dashed var(--muted)}
+.rung .val{font-family:var(--font-data);font-weight:600;font-size:1rem;padding-bottom:4px;text-align:right;font-variant-numeric:tabular-nums}
+.axis{display:grid;grid-template-columns:52px minmax(0,1fr) 64px;gap:12px}
+.axis .ticks{position:relative;height:18px;border-top:1px solid var(--rule)}
+.axis .ticks span{position:absolute;top:2px;transform:translateX(-50%);font-family:var(--font-data);font-size:.75rem;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:.875rem;color:var(--muted)}
+.legend i{display:inline-block;width:18px;height:10px;vertical-align:middle;margin-right:6px}
+.divider{border-top:1px dashed var(--rule);margin:2px 0}
+
+/* revisions chart: zero line in the middle */
+.rev{display:grid;grid-template-columns:48px minmax(0,1fr) 136px;align-items:center;gap:8px}
+.rev .m{font-family:var(--font-data);font-size:.875rem;font-weight:600}
+.rev .t{position:relative;height:26px}
+.rev .zero{position:absolute;left:50%;top:0;bottom:0;border-left:1px solid var(--muted)}
+.rev .b{position:absolute;top:6px;height:14px;background:var(--accent)}
+.rev .b.neg{background:var(--up)}
+.rev .first{position:absolute;top:0;height:26px;width:0;border-left:2px dashed var(--ink)}
+.rev .txt{font-family:var(--font-data);font-size:.875rem;text-align:right;line-height:1.3;font-variant-numeric:tabular-nums}
+.rev .txt span{display:block}
+.rev .txt .chg{white-space:normal}
+
+.tablebox{overflow-x:auto;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:1rem}
+th,td{padding:10px 12px;text-align:right;border-bottom:1px solid var(--rule);white-space:nowrap}
+th{font-size:.875rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;background:var(--accent-soft)}
+th:first-child,td:first-child{text-align:left}
+td{font-family:var(--font-data);font-variant-numeric:tabular-nums}
+td:first-child{font-family:var(--font-body);font-weight:600}
+td .cn{display:block;font-weight:400;font-size:.875rem;color:var(--muted)}
+td.cur{font-weight:600;color:var(--accent)}
+tr:last-child td{border-bottom:0}
+
+.measures{display:flex;flex-direction:column;border-top:1px solid var(--rule)}
+.measure{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;padding:24px 0;border-bottom:1px solid var(--rule)}
+.measure .side{display:flex;flex-direction:column;gap:4px}
+.measure .code{font-family:var(--font-data);font-size:1.563rem;font-weight:600;color:var(--accent);line-height:1}
+.measure .big{font-family:var(--font-data);font-size:1.25rem;font-weight:600}
+.measure .body{display:flex;flex-direction:column;gap:12px}
+.formula{font-family:var(--font-data);font-size:.875rem;background:var(--accent-soft);padding:8px 16px;border-radius:4px;overflow-x:auto;white-space:nowrap}
+.dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;font-size:1rem;margin:0}
+.dl dt{font-weight:600;color:var(--muted);font-size:.875rem;text-transform:uppercase;letter-spacing:.05em;padding-top:3px}
+.dl dd{margin:0}
+
+.steps{display:flex;flex-direction:column;gap:14px}
+.step{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:16px 24px;display:flex;flex-direction:column;gap:8px}
+.step .pair{font-family:var(--font-data);font-weight:600;color:var(--accent)}
+.step .gap{font-size:.875rem;color:var(--muted)}
+.note{border-left:4px solid var(--up);padding:8px 0 8px 16px;display:flex;flex-direction:column;gap:8px}
+
+.log{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--rule)}
+.log li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;padding-top:10px;font-size:1rem}
+.log time{font-family:var(--font-data);font-size:.875rem;color:var(--muted)}
+
+footer{border-top:1px solid var(--rule);padding-top:24px;display:flex;flex-direction:column;gap:8px;font-size:.875rem;color:var(--muted)}
+
+@media (max-width:560px){
+  .measure{grid-template-columns:1fr;gap:12px}
+  .measure .side{flex-direction:row;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .rung,.axis{grid-template-columns:40px minmax(0,1fr) 52px;gap:8px}
+  .rev{grid-template-columns:40px minmax(0,1fr) 104px;gap:8px}
+  .log li{grid-template-columns:1fr;gap:2px}
+}
+
+/* GDP additions: for growth, a rise is good (green) and a drag is coral */
+.chg.good{color:var(--down)} .chg.bad{color:var(--up)}
+.banner{border:1px solid var(--up);border-radius:8px;padding:12px 16px;font-size:.875rem;display:flex;flex-direction:column;gap:4px}
+.banner strong{color:var(--up)}
+
+/* diverging bars, zero in the middle */
+.dv{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) 64px;align-items:center;gap:10px}
+.dv .n{font-size:.875rem;line-height:1.3}
+.dv .n small{display:block;color:var(--muted);font-size:.75rem}
+.dv .t{position:relative;height:26px}
+.dv .zero{position:absolute;left:50%;top:0;bottom:0;border-left:1px solid var(--muted)}
+.dv .b{position:absolute;top:6px;height:14px;background:var(--accent);border-radius:1px}
+.dv .b.neg{background:var(--up)}
+.dv .was{position:absolute;top:0;height:26px;width:0;border-left:2px dashed var(--ink);opacity:.7}
+.dv .v{font-family:var(--font-data);font-weight:600;font-size:.9375rem;text-align:right;font-variant-numeric:tabular-nums}
+.dv.total{border-top:1px solid var(--rule);padding-top:10px}
+.dv.total .n{font-weight:600}
+.dv.sub .n{padding-left:12px}
+
+/* revision ladders */
+.revq{display:flex;flex-direction:column;gap:8px}
+.revq + .revq{border-top:1px dashed var(--rule);padding-top:16px}
+.revq h3{font-size:1rem}
+.est{display:grid;grid-template-columns:112px minmax(0,1fr) 52px;align-items:center;gap:10px}
+.est .l{font-size:.875rem;color:var(--muted);line-height:1.25}
+.est .l small{display:block;font-size:.75rem}
+.est .t{position:relative;height:20px}
+.est .b{position:absolute;left:0;top:3px;height:14px;background:var(--accent);border-radius:0 2px 2px 0}
+.est .b.pending{background:transparent;border:2px dashed var(--muted)}
+.est .v{font-family:var(--font-data);font-weight:600;text-align:right}
+.est.latest .l{color:var(--ink);font-weight:600}
+
+.shareprev{display:flex;flex-direction:column;gap:12px}
+.shareprev img{width:100%;height:auto;border:1px solid var(--rule);border-radius:8px;display:block}
+
+@media (max-width:560px){
+  .dv{grid-template-columns:minmax(0,108px) minmax(0,1fr) 52px;gap:8px}
+  .est{grid-template-columns:92px minmax(0,1fr) 44px;gap:8px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="topbar">
+    <a class="home" href="archive.html">All quarterly reports</a>
+    <span id="theme-label" aria-live="polite">Dark mode</span>
+    <label class="toggle" for="theme-toggle"><input type="checkbox" id="theme-toggle" role="switch" aria-label="Dark mode" aria-checked="true" checked><span class="toggle-track"></span></label>
+  </div>
+  <span class="eyebrow">Gross Domestic Product · Q3 2026, third estimate</span>
+  <h1>The GDP Breakdown</h1>
+  <p>A plain-language read of the latest U.S. GDP report: how fast the economy grew, which kinds of spending pushed growth up or held it back, and how the government's first guess at each quarter gets revised as better data comes in.</p>
+  <p class="source-line">Source: U.S. Bureau of Economic Analysis, <a href="https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd" target="_blank" rel="noopener">GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026</a> (BEA 26-56), released Wednesday, December 23, 2026, and NIPA Tables 1.1.5, 1.1.7, 1.1.11, 1.5.1 and 1.5.2. Figures are seasonally adjusted, and growth rates are at annual rates unless noted. The first estimate for Q4 2026 is scheduled for Thursday, January 28, 2027.</p>
+  <span class="draft">Checked against BEA tables on December 25, 2026</span>
+  <nav class="toc" aria-label="Sections">
+    <a href="#topline">Top line</a><a href="#story">Computers and software</a><a href="#blocks">Building blocks</a><a href="#table">Six quarters</a><a href="#revisions">Revisions</a><a href="#defs">Definitions</a><a href="#read">How to read it</a><a href="#updates">Updates</a>
+  </nav>
+</header>
+
+<!-- TOP LINE -->
+<section aria-labelledby="topline">
+  <span class="eyebrow">1 · Top line</span>
+  <h2 id="topline">The economy grew at a 4.3% pace last quarter, its fastest in more than two years</h2>
+  <div class="stats" id="stats"></div>
+  <p class="muted small">Color key: green means the change is good for growth, red means it is a drag. For inflation, a lower number is shown as good.</p>
+  <ul class="takeaways">
+    <li><strong>Real GDP grew at a 4.3% annual rate from July through September.</strong> That's up from 2.2% in the spring and the fastest quarter in BEA's current tables going back to the start of 2024. BEA's first estimate in October said 3.4%; better data pushed it up 0.9 points in November, and December's third estimate kept it at 4.3%.</li>
+    <li><strong>Over a full year the picture is calmer.</strong> The economy was 2.3% bigger than a year earlier. The 4.3% figure is one strong quarter stretched out to a yearly pace, so the two numbers answer different questions (see section 7).</li>
+    <li><strong>Business investment did the heavy lifting.</strong> Spending on equipment, software, research and business buildings rose 15.4% and added 2.14 points to growth, the most since at least early 2024. Section 2 has the detail.</li>
+    <li><strong>Consumers were still the biggest single piece.</strong> Household spending rose 3.9% and added 2.64 points, with goods up 4.8% and services up 3.6%.</li>
+    <li><strong>Trade and inventories pulled in opposite directions.</strong> Imports jumped 18.9%, which subtracts from GDP, and exports fell 5.1%, so trade took 3.14 points off growth. Businesses rebuilt their stockpiles, which added 1.82 points.</li>
+    <li><strong>Government spending added 0.95 points,</strong> driven by federal spending, which rose 15.6% after falling 2.4% in the spring. Housing was the one weak spot at home, down 4.3%, its fifth decline in six quarters.</li>
+  </ul>
+</section>
+
+<!-- STORY -->
+<section aria-labelledby="story">
+  <span class="eyebrow">2 · This quarter's story</span>
+  <h2 id="story">Computers and software added more to growth than all of government</h2>
+  <p>Business investment is the part of GDP most tied to what companies expect next. This quarter it was concentrated in one place: technology. The chart breaks business and housing investment into its pieces and shows how much each added to the 4.3%.</p>
+  <div class="chart" id="invchart" role="img" aria-label="Contributions to real GDP growth from investment categories, Q3 2026 compared with Q2 2026, in percentage points. Computers and peripheral equipment added 0.84 points and software 0.49."></div>
+  <ul class="takeaways">
+    <li><strong>Computers and other information processing equipment added 0.95 points,</strong> and software added 0.49. Together that's 1.44 points, more than the 0.95 from all federal, state and local government spending combined.</li>
+    <li><strong>Equipment spending overall rose 22.0%</strong> and intellectual property (software, research and development, and creative works) rose 11.5%. Over the past year, equipment is up 14.3% and intellectual property is up 10.1%, so this isn't a one-quarter blip.</li>
+    <li><strong>Business buildings turned around.</strong> Structures rose 10.2% after shrinking for four straight quarters and barely growing in the spring. Housing went the other way, down 4.3%.</li>
+    <li><strong>Watch the import line.</strong> Imports of goods jumped 25.2%. When a business buys a computer made overseas, GDP counts the purchase as investment and then subtracts the import, so the two partly cancel. BEA's release doesn't say how much of this quarter's equipment came from abroad.</li>
+  </ul>
+  <p class="muted small">From BEA Tables 1.1.11, 1.5.1 and 1.5.2. Contributions are in percentage points at an annual rate. "Information processing equipment" is BEA's term for computers, communication gear and similar hardware.</p>
+</section>
+
+<!-- BUILDING BLOCKS -->
+<section aria-labelledby="blocks">
+  <span class="eyebrow">3 · The building blocks</span>
+  <h2 id="blocks">Five kinds of spending add up to GDP, and this quarter four of the seven pieces pushed up</h2>
+  <p>GDP counts everything the economy produces by adding up who bought it: households (C), businesses building and stocking up (I), government (G), and foreigners buying our exports (X). Imports (M) are subtracted, because they were made somewhere else. So GDP = C + I + G + X − M. Each bar shows how many percentage points a piece added to or took away from the 4.3% growth rate.</p>
+  <div class="chart" id="blockchart" role="img" aria-label="Contributions to Q3 2026 real GDP growth: consumer spending +2.64, business investment +2.14, housing −0.16, inventories +1.82, government +0.95, exports −0.60, imports −2.54, total 4.3 percent. Dashed markers show Q2 2026."></div>
+</section>
+
+<!-- TABLE -->
+<section aria-labelledby="table">
+  <span class="eyebrow">4 · Detailed breakout</span>
+  <h2 id="table">Contributions to growth, last six quarters</h2>
+  <p class="muted small">Percentage points at annual rates, seasonally adjusted. The pieces add up to the growth rate in the top row, give or take rounding. From BEA Table 1.5.2.</p>
+  <div class="tablebox"><table id="ctable"></table></div>
+  <p class="muted small">Big swings in imports and inventories, like spring 2025's, often cancel each other out: when businesses rush to bring in goods before a price change, imports jump (subtracting from GDP) and the goods land in warehouses (adding to inventories). That's why economists also watch the steadier measures in section 7.</p>
+</section>
+
+<!-- REVISIONS -->
+<section aria-labelledby="revisions">
+  <span class="eyebrow">5 · Revisions</span>
+  <h2 id="revisions">Every quarter of 2026 has been revised up from its first estimate</h2>
+  <p>BEA can't wait for complete data before telling the country how the economy did. So it publishes three estimates of each quarter, a month apart, each built on more complete information, then revises them again in a yearly update each September. This chart shows each 2026 quarter's path so far.</p>
+  <div class="chart" id="revchart" role="img" aria-label="Real GDP growth estimates by release. Q1 2026: advance 2.0, second 1.6, third 2.1, after the annual update 2.5. Q2 2026: advance 1.5, second 1.5, third 2.2. Q3 2026: advance 3.4, second 4.3, third 4.3."></div>
+  <ul class="takeaways">
+    <li><strong>All three quarters are higher now than first reported:</strong> Q1 by 0.5 points, Q2 by 0.7 and Q3 by 0.9. First estimates this year have run low.</li>
+    <li><strong>Q3's third estimate held at 4.3%, but the pieces moved.</strong> BEA revised up inventories and exports and revised down consumer spending, mostly services, and intellectual property. Imports were revised down, which helps GDP. In November, the jump from 3.4% came mostly from more spending on software and on goods.</li>
+    <li><strong>Q1 shows that revisions can go both ways.</strong> It went from 2.0% to 1.6%, back up to 2.1%, and then to 2.5% when September's annual update revised five years of data.</li>
+  </ul>
+  <div class="note">
+    <p><strong>The three estimates, and when they come.</strong> The <strong>advance estimate</strong> arrives about four weeks after a quarter ends. Some source data isn't in yet, so BEA fills those gaps with its own assumptions and publishes them in a "key source data and assumptions" file. The <strong>second estimate</strong> comes about a month later with more complete data and adds corporate profits. The <strong>third estimate</strong> comes a month after that and adds GDP by industry and by state. Each <strong>annual update</strong>, released with the third estimate in late September, revises the last several years; the 2026 update covered the first quarter of 2021 through the first quarter of 2026.</p>
+    <p><strong>What the December 23 report changed:</strong> growth stayed at 4.3%, the mix of spending shifted (section 8 lists every number that moved), and corporate profits were revised down $5.2 billion. It also gave the first look at Q3 growth by industry: output rose 9.4% for private goods-producing industries, 3.7% for private services-producing industries and 0.8% for government, led by information and durable goods manufacturing.</p>
+  </div>
+</section>
+
+<!-- DEFINITIONS -->
+<section aria-labelledby="defs">
+  <span class="eyebrow">6 · Definitions for beginners</span>
+  <h2 id="defs">What each piece actually counts</h2>
+  <div class="note">
+    <p><strong>Four ideas to know first.</strong> <strong>GDP</strong> (gross domestic product) is the value of all the goods and services produced in the United States in a period. <strong>Real</strong> GDP strips out price changes, so growth means more stuff, not just higher prices; "current-dollar" or "nominal" GDP doesn't. An <strong>annual rate</strong> takes one quarter's growth and shows what it would be if it kept up for a full year: Q3's real growth was a little over 1% for the quarter itself, which works out to about 4.3% a year. A <strong>contribution</strong>, in percentage points, is how much of that growth rate came from one piece.</p>
+  </div>
+  <div class="measures" id="measures"></div>
+  <p class="muted small">Shares of GDP are computed from BEA Table 1.1.5 (current dollars, annual rate, Q3 2026: GDP $33,067.8 billion). Because imports are subtracted, the shares of C, I, G and net exports add to 100%.</p>
+</section>
+
+<!-- HOW TO READ -->
+<section aria-labelledby="read">
+  <span class="eyebrow">7 · How to read it</span>
+  <h2 id="read">Five comparisons that tell you whether a quarter was really strong</h2>
+  <div class="steps">
+    <div class="step">
+      <span class="pair">Annual rate vs past year · 4.3% vs 2.3% <span class="gap">(gap 2.0)</span></span>
+      <p><strong>What's different:</strong> The headline takes one quarter and stretches it to a yearly pace. The year-over-year number compares this quarter with the same quarter a year earlier, so it covers four quarters at once.</p>
+      <p><strong>Why the gap moves:</strong> One very strong or very weak quarter swings the annual rate a lot but barely moves the year-over-year number.</p>
+      <p><strong>What it shows now:</strong> A strong quarter on top of a weak one: Q4 2025 grew just 0.2%. Over the year, growth has been steady at around 2% to 2.6%.</p>
+    </div>
+    <div class="step">
+      <span class="pair">GDP vs GDI · 4.3% vs 4.6%</span>
+      <p><strong>What's different:</strong> GDP adds up what was spent. Gross domestic income (GDI) adds up what was earned: wages, profits, interest and rent. In theory they're equal, but they come from different data, so they never match exactly.</p>
+      <p><strong>Why the gap moves:</strong> When the two disagree by a lot, one of them is likely to be revised. Economists often average them.</p>
+      <p><strong>What it shows now:</strong> They agree closely. GDI grew 4.6%, revised up from 4.4%, and the average of the two is 4.4%, which makes the strong quarter more believable.</p>
+    </div>
+    <div class="step">
+      <span class="pair">Headline vs core demand · 4.3% vs 5.5%</span>
+      <p><strong>What's different:</strong> "Real final sales to private domestic purchasers" is BEA's name for just consumer spending plus business and housing investment. It leaves out the three noisiest pieces: inventories, trade and government.</p>
+      <p><strong>Why the gap moves:</strong> It tells you how strong demand from U.S. households and businesses is underneath the swings.</p>
+      <p><strong>What it shows now:</strong> Even stronger than the headline, at 5.5%. That's down from 5.8% in November but still above October's 4.9%. Private demand was the real engine; trade was the brake.</p>
+    </div>
+    <div class="step">
+      <span class="pair">Real vs current dollars · 4.3% vs 6.3%</span>
+      <p><strong>What's different:</strong> Current-dollar GDP counts sales at the prices paid. Real GDP takes the price increases out.</p>
+      <p><strong>Why the gap moves:</strong> The gap is roughly inflation across the whole economy. It widens when prices rise faster.</p>
+      <p><strong>What it shows now:</strong> A gap of about 2.0 points. Consumer prices (the PCE price index, the Federal Reserve's preferred gauge) rose at a 2.2% rate in the quarter, down from 5.0% in the spring. Over the past year they're up 3.5%.</p>
+    </div>
+    <div class="step">
+      <span class="pair">Inventories vs imports · +1.82 vs −2.54 points</span>
+      <p><strong>What's different:</strong> Both are bookkeeping-heavy pieces. Inventories count goods made or bought but not yet sold. Imports are subtracted so foreign-made goods don't count as U.S. production.</p>
+      <p><strong>Why the gap moves:</strong> They often move together in opposite directions, since many imports go straight onto shelves and into warehouses.</p>
+      <p><strong>What it shows now:</strong> Businesses went from drawing down their stockpiles in the spring to adding to them, while imports rose fast. Net, the pair took about 0.7 points off growth.</p>
+    </div>
+  </div>
+  <div class="note">
+    <p><strong>How to read them together.</strong> A quarter is truly strong when the headline, the year-over-year rate, GDI and core demand all point the same way. In Q3 2026 the headline, GDI and core demand all came in above 4%, while year-over-year growth stayed near its trend. That's a strong quarter after a weak stretch, led by private spending, especially on technology.</p>
+  </div>
+</section>
+
+<!-- UPDATES -->
+<section aria-labelledby="updates">
+  <span class="eyebrow">8 · Updates</span>
+  <h2 id="updates">This page changes when BEA changes its numbers</h2>
+  <p>Each quarter gets its own page, and this page always shows the latest quarter. When BEA publishes the second or third estimate, or an annual update, the page is corrected and the change is listed below, with the old and new values.</p>
+  <p>Every other change to the page, down to wording and typography, is listed with its date on the <a href="changes.html">Changes page</a>.</p>
+  <p class="small"><a href="archive.html">All quarterly reports</a> · <a href="changes.html">Changes to this page</a></p>
+  <h3>What changed on this page</h3>
+  <ul class="log">
+    <li><time datetime="2026-12-25">Dec 25, 2026</time><span>Updated to the third estimate released December 23. Growth stayed at 4.3%. Contributions, in points: consumer spending 2.78 to 2.64, business investment 2.22 to 2.14, housing −0.13 to −0.16, inventories 1.64 to 1.82, government 0.97 to 0.95, exports −0.63 to −0.60, imports −2.58 to −2.54. GDI 4.4% to 4.6%. Core demand 5.8% to 5.5%. Current-dollar GDP 6.2% to 6.3%. PCE prices 2.1% to 2.2%, core 2.5% to 2.6%. Corporate profits +$206.0B to +$200.9B.</span></li>
+    <li><time datetime="2026-12-18">Dec 18, 2026</time><span>First version, from the second estimate released November 25.</span></li>
+  </ul>
+</section>
+
+
+<footer>
+  <span><strong>Sources.</strong> U.S. Bureau of Economic Analysis, <a href="https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd" target="_blank" rel="noopener">GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026</a>, released December 23, 2026; <a href="https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026" target="_blank" rel="noopener">GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026</a>, November 25, 2026; <a href="https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026" target="_blank" rel="noopener">GDP (Advance Estimate), 3rd Quarter 2026</a>, October 29, 2026; earlier 2026 GDP releases of April 30, June 25, July 30, August 26 and September 30; <a href="https://www.bea.gov/itable/national-gdp-and-personal-income" target="_blank" rel="noopener">NIPA Tables</a> 1.1.5, 1.1.7, 1.1.11, 1.5.1 and 1.5.2; <a href="https://www.bea.gov/news/schedule" target="_blank" rel="noopener">BEA release schedule</a>.</span>
+  <span>GDP is measured from many sources, including Census Bureau surveys of retail sales, construction and trade, and is revised as those sources are updated. Next release: January 28, 2027 (first estimate for Q4 2026).</span>
+  <span><a href="changes.html">Changes to this page</a>: every edit, with its date, from data updates to typography.</span>
+</footer>
+
+</div>
+
+<script>
+{
+const D = {
+  stats:[
+    {label:"Real GDP growth, annual rate",value:"4.3%",subs:[["+0.9","good"," vs first estimate (3.4%)"],["+2.1","good"," vs Q2 (2.2%)"]]},
+    {label:"Growth over the past year",value:"2.3%",subs:[["+0.1","good"," vs Q2 (2.2%)"],["","","Q3 2025 to Q3 2026"]]},
+    {label:"Size of the economy",value:"$33.07T",subs:[["","","Annual rate, current dollars"],["","","+6.3% annual rate before taking out inflation"]]},
+    {label:"Consumer prices (PCE), annual rate",value:"2.2%",subs:[["−2.8","good"," vs Q2 (5.0%)"],["","","Core 2.6%; past year 3.5%"]]},
+    {label:"Gross domestic income (GDI)",value:"4.6%",subs:[["+2.3","good"," vs Q2 (2.3%)"],["","","Average of GDP and GDI: 4.4%"]]},
+    {label:"Corporate profits",value:"+$200.9B",subs:[["","","Increase in Q3"],["","","Q2 increase: +$384.0B"]]}
+  ],
+  /* percentage points: [label, note, Q3 2026, Q2 2026] */
+  inv:[
+    ["Computers and peripherals","equipment",0.84,-0.09],
+    ["Other information processing","equipment",0.11,0.28],
+    ["Industrial equipment","equipment",0.23,0.28],
+    ["Transportation equipment","equipment",-0.07,0.24],
+    ["Other equipment","equipment",0.10,0.04],
+    ["Software","intellectual property",0.49,0.33],
+    ["Research and development","intellectual property",0.12,0.17],
+    ["Creative works","entertainment, literary, artistic",0.02,0.01],
+    ["Business structures","offices, factories, mines",0.29,0.00],
+    ["Housing","new homes, improvements",-0.16,0.10]
+  ],
+  blocks:[
+    ["Consumer spending","C",2.64,2.51],
+    ["Business investment","I, fixed nonresidential",2.14,1.25],
+    ["Housing","I, residential",-0.16,0.10],
+    ["Inventories","I, change in stockpiles",1.82,-0.53],
+    ["Government","G",0.95,-0.01],
+    ["Exports","X",-0.60,0.56],
+    ["Imports","M, subtracted",-2.54,-1.66]
+  ],
+  q:["Q2 2025","Q3 2025","Q4 2025","Q1 2026","Q2 2026","Q3 2026"],
+  gdp:[4.0,3.9,0.2,2.5,2.2,4.3],
+  rows:[
+    ["Consumer spending",0,[1.43,2.45,1.28,0.49,2.51,2.64]],
+    ["Goods",1,[0.57,0.62,0.21,0.17,0.94,0.99]],
+    ["Services",1,[0.86,1.84,1.07,0.32,1.57,1.65]],
+    ["Business investment",0,[1.05,0.54,0.30,1.36,1.25,2.14]],
+    ["Equipment",1,[0.38,0.47,0.37,0.82,0.74,1.22]],
+    ["Intellectual property",1,[0.84,0.32,0.24,0.83,0.51,0.63]],
+    ["Structures",1,[-0.17,-0.25,-0.31,-0.29,0.00,0.29]],
+    ["Housing",0,[-0.17,-0.25,-0.07,-0.29,0.10,-0.16]],
+    ["Inventories",0,[-3.17,-0.14,-0.04,0.18,-0.53,1.82]],
+    ["Exports",0,[-0.21,0.99,-0.46,1.43,0.56,-0.60]],
+    ["Imports",0,[4.71,0.01,0.21,-1.47,-1.66,-2.54]],
+    ["Government",0,[0.40,0.28,-1.01,0.80,-0.01,0.95]],
+    ["Federal",1,[-0.03,0.03,-1.07,0.64,-0.15,0.90]],
+    ["State and local",1,[0.42,0.24,0.06,0.16,0.13,0.06]]
+  ],
+  /* [quarter, [[estimate, date, value or null, latest?]]] */
+  rev:[
+    ["Q1 2026 (January to March)",[["Advance","Apr 30",2.0],["Second","",1.6],["Third","Jun 25",2.1],["Annual update","Sep 30",2.5,1]]],
+    ["Q2 2026 (April to June)",[["Advance","Jul 30",1.5],["Second","Aug 26",1.5],["Third","Sep 30",2.2,1]]],
+    ["Q3 2026 (July to September)",[["Advance","Oct 29",3.4],["Second","Nov 25",4.3],["Third","Dec 23",4.3,1]]]
+  ],
+  measures:[
+    {k:"C",name:"Consumer spending",bea:"Personal consumption expenditures",share:"67.5%",c:2.64,d:0.13,g:"3.9%",y:"2.6%",
+     what:"What households spend on goods, like cars, groceries and clothes, and on services, like rent, health care, restaurants and haircuts. It's two-thirds of the economy, which is why it usually decides whether GDP grows.",
+     f:"$22,327.5B ÷ $33,067.8B GDP = 67.5%",
+     ex:"Jasmine buys a new laptop and pays her phone bill. Both count in C.",
+     now:"Up 3.9%, with goods up 4.8% and services up 3.6%. Health care added just 0.25 points after 0.79 in the spring, while restaurants and hotels added 0.37."},
+    {k:"I",name:"Investment",bea:"Gross private domestic investment",share:"18.7%",c:3.80,d:2.98,g:"22.8%",y:"8.6%",
+     what:"Spending by businesses on equipment, software, research and buildings, spending on new homes and home improvements, and the change in businesses' inventories. Here \"investment\" means building or buying things that produce later, not buying stocks.",
+     f:"$6,173.6B ÷ $33,067.8B GDP = 18.7%",
+     ex:"A hospital buys a new imaging machine and a builder finishes a house. Both count in I. Buying shares of stock does not.",
+     now:"Up 22.8%, the biggest contributor this quarter. Business investment added 2.14 points, inventories 1.82, and housing took away 0.16."},
+    {k:"G",name:"Government",bea:"Government consumption expenditures and gross investment",share:"17.5%",c:0.95,d:0.96,g:"5.6%",y:"1.0%",
+     what:"What federal, state and local governments spend on employees' pay, supplies, and building things like roads, schools and military equipment. Social Security checks and other benefit payments aren't counted here, because the government isn't buying anything; they show up in C when people spend the money.",
+     f:"$5,770.8B ÷ $33,067.8B GDP = 17.5%",
+     ex:"A county pays a contractor to repave a road. That counts in G. A Social Security check does not.",
+     now:"Federal spending rose 15.6%, with defense up 11.2% and nondefense up 22.5%, after falling in the spring. State and local spending grew just 0.5%. In October, BEA noted that smaller sales of oil from the Strategic Petroleum Reserve raised measured federal spending, with no direct effect on GDP because the oil shows up elsewhere in the accounts."},
+    {k:"X",name:"Exports",bea:"Exports of goods and services",share:"11.4%",c:-0.60,d:-1.16,g:"−5.1%",y:"2.1%",
+     what:"Goods and services made here and sold to buyers in other countries, including what foreign visitors spend while in the U.S.",
+     f:"$3,758.2B ÷ $33,067.8B GDP = 11.4%",
+     ex:"A farm in Iowa sells soybeans to a buyer in Japan. That counts in X.",
+     now:"Down 5.1%, with goods down 7.2% and services down 1.0%, after strong gains of 13.9% and 5.0% in the first two quarters of the year."},
+    {k:"M",name:"Imports",bea:"Imports of goods and services, subtracted",share:"−15.0%",c:-2.54,d:-0.88,g:"18.9%",y:"10.1%",
+     what:"Goods and services bought from other countries. They're already counted inside C, I and G when someone buys them, so GDP subtracts them to count only what was made in the U.S. Rising imports often mean strong spending at home, not a weak economy.",
+     f:"$4,962.3B ÷ $33,067.8B GDP = 15.0%, subtracted",
+     ex:"A store imports a TV from South Korea and sells it to Jasmine. Her purchase adds to C, the import is subtracted, and GDP doesn't change.",
+     now:"Up 18.9%, driven by goods, up 25.2%. Imports of services fell 3.5%."}
+  ]
+};
+const $ = id => document.getElementById(id);
+const sg = (n,dp=2) => (n>0?"+":n<0?"−":"")+Math.abs(n).toFixed(dp);
+const gb = n => n>0?"good":n<0?"bad":"flat";
+
+$("stats").innerHTML = D.stats.map(s=>`<div class="stat"><span class="label">${s.label}</span><span class="value">${s.value}</span><span class="sub">${s.subs.map(([c,k,t])=>`<span>${c?`<span class="chg ${k}">${c}</span>`:""}${t}</span>`).join("")}</span></div>`).join("");
+
+/* diverging bars with a dashed marker for the prior quarter */
+const dv = (rows,max,cls="") => rows.map(([n,note,v,was])=>{
+  const pos=x=>(50+x/max*50).toFixed(2), left=pos(Math.min(0,v)), w=(Math.abs(v)/max*50).toFixed(2);
+  return `<div class="dv ${cls}"><span class="n">${n}<small>${note}</small></span><div class="t"><div class="zero"></div><div class="b${v<0?" neg":""}" style="left:${left}%;width:${w}%"></div>${was==null?"":`<div class="was" style="left:${pos(was)}%"></div>`}</div><span class="v">${sg(v)}</span></div>`}).join("");
+const axis = (max,ticks) => `<div class="dv" aria-hidden="true"><span></span><div style="position:relative;height:18px;border-top:1px solid var(--rule)">${ticks.map(t=>`<span style="position:absolute;top:2px;left:${(50+t/max*50).toFixed(2)}%;transform:translateX(-50%);font-family:var(--font-data);font-size:.75rem;color:var(--muted)">${t===0?"0":sg(t,t%1?1:0)}</span>`).join("")}</div><span></span></div>`;
+const legend = (a,b) => `<div class="legend"><span><i style="background:var(--accent)"></i>${a}, added to growth</span><span><i style="background:var(--up)"></i>${a}, subtracted</span><span><i style="border-right:2px dashed var(--ink);width:10px"></i>${b}</span></div>`;
+
+$("invchart").innerHTML = dv(D.inv,1) + axis(1,[-1,-0.5,0,0.5,1]) + legend("Q3 2026","Q2 2026") +
+  `<p class="muted small">Percentage points of real GDP growth, at an annual rate. Equipment, intellectual property and business structures together are "business investment" (2.14 points).</p>`;
+
+$("blockchart").innerHTML = dv(D.blocks,3) + dv([["Real GDP growth","percent, annual rate",4.3,2.2]],5,"total") +
+  axis(3,[-3,-1.5,0,1.5,3]) + legend("Q3 2026","Q2 2026") +
+  `<p class="muted small">Percentage points at an annual rate; the seven pieces add to 4.25, which BEA rounds to 4.3%. The total row uses its own scale. From BEA Table 1.5.2.</p>`;
+
+$("ctable").innerHTML = `<thead><tr><th>Piece of GDP</th>${D.q.map(m=>`<th>${m}</th>`).join("")}<th>Change from Q2 2026</th></tr></thead><tbody>`+
+  `<tr><td>Real GDP growth<span class="cn">percent, annual rate</span></td>${D.gdp.map((v,i)=>`<td${i===5?' class="cur"':''}>${v.toFixed(1)}</td>`).join("")}<td><span class="chg good">+2.1</span></td></tr>`+
+  D.rows.map(([n,sub,v])=>{const d=+(v[5]-v[4]).toFixed(2);
+    return `<tr><td style="${sub?'font-weight:400;padding-left:28px':''}">${n}</td>${v.map((x,i)=>`<td${i===5?' class="cur"':''}>${x.toFixed(2)}</td>`).join("")}<td><span class="chg ${gb(d)}">${d===0?"0.00":sg(d)}</span></td></tr>`}).join("")+`</tbody>`;
+
+const RM=5, rw=v=>(v/RM*100).toFixed(2)+"%";
+$("revchart").innerHTML = D.rev.map(([q,es])=>`<div class="revq"><h3>${q}</h3>${es.map(([e,dt,v,l])=>`<div class="est${l?" latest":""}"><span class="l">${e}${l?" (latest)":""}<small>${dt}</small></span><div class="t">${v==null?`<div class="b pending" style="width:${rw(4.3)}"></div>`:`<div class="b" style="width:${rw(v)}"></div>`}</div><span class="v">${v==null?"…":v.toFixed(1)+"%"}</span></div>`).join("")}</div>`).join("")+
+  `<div class="est" aria-hidden="true"><span></span><div style="position:relative;height:18px;border-top:1px solid var(--rule)">${[0,1,2,3,4,5].map(t=>`<span style="position:absolute;top:2px;left:${rw(t)};transform:translateX(-50%);font-family:var(--font-data);font-size:.75rem;color:var(--muted)">${t}%</span>`).join("")}</div><span></span></div>
+  <p class="muted small">Real GDP growth, percent at an annual rate, as first published in each BEA release. Q2's third estimate came out with the 2026 annual update.</p>`;
+
+$("measures").innerHTML = D.measures.map(m=>`<article class="measure">
+  <div class="side"><span class="code">${m.k}</span><span class="big">${sg(m.c)} pts</span><span class="chg ${gb(m.d)}">${sg(m.d)} vs Q2</span><span class="chg flat">${m.share} of GDP</span></div>
+  <div class="body">
+    <h3>${m.name} [${m.bea}]</h3>
+    <p>${m.what}</p>
+    <div class="formula">${m.f}</div>
+    <dl class="dl"><dt>Example</dt><dd>${m.ex}</dd>
+    <dt>Growth</dt><dd>${m.g} at an annual rate in Q3; ${m.y} over the past year.</dd>
+    <dt>This quarter</dt><dd>${m.now}</dd></dl>
+  </div></article>`).join("");
+}
+</script>
+<script>(function(){var r=document.documentElement,c=document.getElementById("theme-toggle"),l=document.getElementById("theme-label");
+function set(d){r.setAttribute("data-theme",d?"dark":"light");c.checked=d;c.setAttribute("aria-checked",String(d));l.textContent=d?"Dark mode":"Light mode"}
+set(r.getAttribute("data-theme")!=="light");
+c.addEventListener("change",function(){set(c.checked);try{localStorage.setItem("gdp-theme",c.checked?"dark":"light")}catch(e){}})})()</script>
+</body>
+</html>
